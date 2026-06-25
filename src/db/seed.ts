@@ -3,13 +3,14 @@
  * Household: Simon and Laurie. Six months of realistic fake transactions.
  * Run: npm run db:seed
  */
+import "dotenv/config";
 import { Pool } from "pg";
 import { drizzle } from "drizzle-orm/node-postgres";
 import { eq } from "drizzle-orm";
 import * as schema from "./schema";
 
 const pool = new Pool({
-  connectionString: process.env.DATABASE_URL ?? "postgresql://commonwealth:commonwealth_dev@localhost:5432/commonwealth",
+  connectionString: process.env.DATABASE_URL ?? "postgresql://commonwealth:commonwealth_dev@localhost:5440/commonwealth",
 });
 
 const db = drizzle(pool, { schema });

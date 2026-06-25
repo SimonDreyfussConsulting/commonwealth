@@ -8,7 +8,7 @@ function getPool(): Pool {
   if (!_pool) {
     const url =
       process.env.DATABASE_URL ??
-      "postgresql://commonwealth:commonwealth_dev@localhost:5432/commonwealth";
+      "postgresql://commonwealth:commonwealth_dev@localhost:5440/commonwealth";
     _pool = new Pool({ connectionString: url });
   }
   return _pool;

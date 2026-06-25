@@ -16,7 +16,7 @@ Start dev server:
 
 ## Docker Compose
 
-Postgres runs on port 5432. Credentials match DATABASE_URL in .env.example.
+Postgres runs on port 5440 (host) mapped to 5432 (container). Credentials match DATABASE_URL in .env.example. Port 5432 and 5433 are reserved for any local Postgres installations on this machine.
 Data is persisted in the postgres_data Docker volume.
 
 To reset the database:

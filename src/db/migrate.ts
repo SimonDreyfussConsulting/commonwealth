@@ -1,3 +1,4 @@
+import "dotenv/config";
 import { Pool } from "pg";
 import fs from "fs";
 import path from "path";
@@ -5,7 +6,7 @@ import path from "path";
 async function runMigrations() {
   const url =
     process.env.DATABASE_URL ??
-    "postgresql://commonwealth:commonwealth_dev@localhost:5432/commonwealth";
+    "postgresql://commonwealth:commonwealth_dev@localhost:5440/commonwealth";
 
   const pool = new Pool({ connectionString: url });
 
